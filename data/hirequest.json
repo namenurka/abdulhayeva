@@ -1,0 +1,183 @@
+{
+  "WT4S97": {
+    "code": "WT4S97",
+    "createdAt": 1796145294775,
+    "state": "LOBBY",
+    "round": 1,
+    "config": {
+      "employerCount": 3,
+      "candidatesPerJob": 8,
+      "writingMinutes": 15,
+      "reviewMinutes": 10,
+      "maxLetterLength": 1500,
+      "blockPaste": false
+    },
+    "jobs": [
+      {
+        "id": "job-1",
+        "title": "Customer Experience Lead",
+        "companyDescription": "NovaPulse Commerce is a fast-growing eco-friendly delivery platform known for same-day sustainable packaging and human-first support.",
+        "requirements": "Strong empathy, calm conflict de-escalation, clear written communication, and ability to turn frustrated shoppers into loyal advocates.",
+        "scenario": "A loyal customer is furious because their anniversary gift arrived two days late and the box was dented. Write an application letter explaining step by step how you would respond, resolve the issue, and rebuild their trust.",
+        "maxLetterLength": 1500,
+        "deadlineMinutes": 15
+      },
+      {
+        "id": "job-2",
+        "title": "Junior Product Designer",
+        "companyDescription": "AetherLabs builds accessible productivity and study tools used by over 400,000 students and remote teams worldwide.",
+        "requirements": "User-centered thinking, creative problem solving, basic accessibility awareness, and crisp storytelling without jargon.",
+        "scenario": "Users complain that your mobile app onboarding takes too long and 40% drop off before finishing setup. Pitch your redesign idea in an application letter, detailing what you would simplify and how you would test if it worked.",
+        "maxLetterLength": 1500,
+        "deadlineMinutes": 15
+      },
+      {
+        "id": "job-3",
+        "title": "Operations & Event Coordinator",
+        "companyDescription": "Vertex Summit Group produces high-energy tech career fairs, hackathons, and university leadership conferences across the region.",
+        "requirements": "Rapid prioritization under pressure, vendor coordination, contingency planning, and upbeat team leadership.",
+        "scenario": "Two hours before a 300-person campus summit opens, the keynote speaker cancels due to a flight delay and the main projector fails. Write an application letter explaining your triage plan for the first 30 minutes and how you keep attendees engaged.",
+        "maxLetterLength": 1500,
+        "deadlineMinutes": 15
+      }
+    ],
+    "players": {
+      "9ce592be-7706-474f-b07a-8d22d260b935": {
+        "id": "9ce592be-7706-474f-b07a-8d22d260b935",
+        "token": "01d1012c178c0dd2c905be69d56fb646901ef37b9c4a41eb",
+        "username": "Abdulhayeva Mushtariy",
+        "isAdmin": true,
+        "role": "ADMIN",
+        "assignedJobId": null,
+        "connected": false,
+        "joinedAt": 1796145294775,
+        "avatarHue": 354
+      }
+    },
+    "phaseEndsAt": null,
+    "letters": {},
+    "reviews": {},
+    "winners": {}
+  },
+  "ADQ5D3": {
+    "code": "ADQ5D3",
+    "createdAt": 1796145723311,
+    "state": "LOBBY",
+    "round": 1,
+    "config": {
+      "employerCount": 3,
+      "candidatesPerJob": 8,
+      "writingMinutes": 15,
+      "reviewMinutes": 10,
+      "maxLetterLength": 1500,
+      "blockPaste": false
+    },
+    "jobs": [
+      {
+        "id": "job-1",
+        "title": "Customer Experience Lead",
+        "companyDescription": "NovaPulse Commerce is a fast-growing eco-friendly delivery platform known for same-day sustainable packaging and human-first support.",
+        "requirements": "Strong empathy, calm conflict de-escalation, clear written communication, and ability to turn frustrated shoppers into loyal advocates.",
+        "scenario": "A loyal customer is furious because their anniversary gift arrived two days late and the box was dented. Write an application letter explaining step by step how you would respond, resolve the issue, and rebuild their trust.",
+        "maxLetterLength": 1500,
+        "deadlineMinutes": 15
+      },
+      {
+        "id": "job-2",
+        "title": "Junior Product Designer",
+        "companyDescription": "AetherLabs builds accessible productivity and study tools used by over 400,000 students and remote teams worldwide.",
+        "requirements": "User-centered thinking, creative problem solving, basic accessibility awareness, and crisp storytelling without jargon.",
+        "scenario": "Users complain that your mobile app onboarding takes too long and 40% drop off before finishing setup. Pitch your redesign idea in an application letter, detailing what you would simplify and how you would test if it worked.",
+        "maxLetterLength": 1500,
+        "deadlineMinutes": 15
+      },
+      {
+        "id": "job-3",
+        "title": "Operations & Event Coordinator",
+        "companyDescription": "Vertex Summit Group produces high-energy tech career fairs, hackathons, and university leadership conferences across the region.",
+        "requirements": "Rapid prioritization under pressure, vendor coordination, contingency planning, and upbeat team leadership.",
+        "scenario": "Two hours before a 300-person campus summit opens, the keynote speaker cancels due to a flight delay and the main projector fails. Write an application letter explaining your triage plan for the first 30 minutes and how you keep attendees engaged.",
+        "maxLetterLength": 1500,
+        "deadlineMinutes": 15
+      }
+    ],
+    "players": {
+      "516844c6-ae3a-48b3-9cbf-45205af24122": {
+        "id": "516844c6-ae3a-48b3-9cbf-45205af24122",
+        "token": "8c72e5c2aa0643ca6b39567c155be2cfd93b110a060ab59e",
+        "username": "m_aziz0426",
+        "isAdmin": true,
+        "role": "ADMIN",
+        "assignedJobId": null,
+        "connected": false,
+        "joinedAt": 1796145723311,
+        "avatarHue": 284
+      }
+    },
+    "phaseEndsAt": null,
+    "letters": {},
+    "reviews": {},
+    "winners": {}
+  },
+  "MNV4DJ": {
+    "code": "MNV4DJ",
+    "createdAt": 1796145871004,
+    "state": "LOBBY",
+    "round": 1,
+    "config": {
+      "employerCount": 3,
+      "candidatesPerJob": 8,
+      "writingMinutes": 15,
+      "reviewMinutes": 10,
+      "maxLetterLength": 1500,
+      "blockPaste": false
+    },
+    "jobs": [
+      {
+        "id": "job-1",
+        "title": "Customer Experience Lead",
+        "companyDescription": "NovaPulse Commerce is a fast-growing eco-friendly delivery platform known for same-day sustainable packaging and human-first support.",
+        "requirements": "Strong empathy, calm conflict de-escalation, clear written communication, and ability to turn frustrated shoppers into loyal advocates.",
+        "scenario": "A loyal customer is furious because their anniversary gift arrived two days late and the box was dented. Write an application letter explaining step by step how you would respond, resolve the issue, and rebuild their trust.",
+        "maxLetterLength": 1500,
+        "deadlineMinutes": 15
+      },
+      {
+        "id": "job-2",
+        "title": "Junior Product Designer",
+        "companyDescription": "AetherLabs builds accessible productivity and study tools used by over 400,000 students and remote teams worldwide.",
+        "requirements": "User-centered thinking, creative problem solving, basic accessibility awareness, and crisp storytelling without jargon.",
+        "scenario": "Users complain that your mobile app onboarding takes too long and 40% drop off before finishing setup. Pitch your redesign idea in an application letter, detailing what you would simplify and how you would test if it worked.",
+        "maxLetterLength": 1500,
+        "deadlineMinutes": 15
+      },
+      {
+        "id": "job-3",
+        "title": "Operations & Event Coordinator",
+        "companyDescription": "Vertex Summit Group produces high-energy tech career fairs, hackathons, and university leadership conferences across the region.",
+        "requirements": "Rapid prioritization under pressure, vendor coordination, contingency planning, and upbeat team leadership.",
+        "scenario": "Two hours before a 300-person campus summit opens, the keynote speaker cancels due to a flight delay and the main projector fails. Write an application letter explaining your triage plan for the first 30 minutes and how you keep attendees engaged.",
+        "maxLetterLength": 1500,
+        "deadlineMinutes": 15
+      }
+    ],
+    "players": {
+      "9e88c0f2-284a-43ac-a9ee-f44096f6f041": {
+        "id": "9e88c0f2-284a-43ac-a9ee-f44096f6f041",
+        "token": "4dfdb42173ec8b7dcd0836e1387e3a3ba024f3e767ddfc00",
+        "username": "Abdulhayeva Mushtariy",
+        "isAdmin": true,
+        "role": "ADMIN",
+        "assignedJobId": null,
+        "connected": true,
+        "joinedAt": 1796145871005,
+        "avatarHue": 354
+      }
+    },
+    "phaseEndsAt": null,
+    "letters": {},
+    "reviewSlots": {},
+    "employerConfirmed": {},
+    "winners": {}
+  }
+}
